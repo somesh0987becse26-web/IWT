@@ -1,0 +1,8 @@
+Experiment 1: Client-Server Architecture and HTTP Requests/Responses
+In this experiment, we learn how a web browser (client) talks to a web server.
+When you type a website address, the browser sends an HTTP request to the server.
+The server processes this request and sends back an HTTP response with the webpage data.
+We use Browser Developer Tools (Network tab) to inspect these live messages.
+We observe request methods like GET and POST, along with status codes like 200 OK.
+We also check request and response headers that carry extra details like file type.
+This helps us understand how websites actually load over the internet.
